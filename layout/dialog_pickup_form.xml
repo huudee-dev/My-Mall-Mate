@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:orientation="vertical"
+    android:paddingStart="24dp"
+    android:paddingTop="16dp"
+    android:paddingEnd="24dp"
+    android:paddingBottom="8dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="@string/t_we_will_get_your_current_location_and_op_4651542f"
+        android:textColor="?android:attr/textColorSecondary"
+        android:textSize="13sp" />
+
+    <EditText
+        android:id="@+id/etPickupNote"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="12dp"
+        android:hint="@string/t_gate_name_or_number_optional_227da15b"
+        android:importantForAutofill="no"
+        android:inputType="text"
+        android:maxLength="40"
+        android:singleLine="true" />
+</LinearLayout>
